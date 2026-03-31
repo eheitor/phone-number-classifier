@@ -22,7 +22,7 @@ Classificar números telefônicos com base em:
 Remove caracteres não numéricos.
 
 Ex:
-+55 (11) 4914-4247 → 551149144247
++55 (11) 4914-4299 → 551149144299
 
 ---
 
@@ -30,7 +30,7 @@ Ex:
 Primeiros 2 dígitos.
 
 Ex:
-551149144247 → DDI = 55
+551149144299 → DDI = 55
 
 ---
 
@@ -129,7 +129,7 @@ Saída:
   "ddd": "11",
   "isMobile": true,
   "originOperator": "Vivo",
-  "normalizedNumber": "+5511949144247"
+  "normalizedNumber": "+5511949144299"
 }
 ```
 
@@ -139,7 +139,7 @@ Saída:
 
 Entrada:
 ```
-+551632340800
++551632340899
 ```
 
 Saída:
@@ -149,7 +149,7 @@ Saída:
   "ddd": "16",
   "isMobile": false,
   "originOperator": null,
-  "normalizedNumber": "+551632340800"
+  "normalizedNumber": "+551632340899"
 }
 ```
 
