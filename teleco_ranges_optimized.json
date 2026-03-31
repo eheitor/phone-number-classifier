@@ -1,0 +1,9140 @@
+{
+  "metadata": {
+    "fonte": "https://www.teleco.com.br/num_cel.asp",
+    "geradoEm": "2026-03-31T12:37:08.150Z",
+    "descricao": "Faixas de numeracao movel por DDD (prefixo de 5 digitos)",
+    "totalDdds": 67,
+    "totalFaixas": 1799
+  },
+  "ddds": {
+    "11": [
+      {
+        "operadora": "Vivo",
+        "inicio": 91000,
+        "fim": 91085
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 91086,
+        "fim": 91086
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 91087,
+        "fim": 91299
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 91300,
+        "fim": 91376
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 91377,
+        "fim": 91396
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 91397,
+        "fim": 91476
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 91477,
+        "fim": 91549
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 91550,
+        "fim": 91799
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 91800,
+        "fim": 91819
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 91820,
+        "fim": 91879
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 91880,
+        "fim": 91889
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 91890,
+        "fim": 91931
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91932,
+        "fim": 91932
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 91933,
+        "fim": 91999
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92015
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 92016,
+        "fim": 92016
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92017,
+        "fim": 92020
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 92021,
+        "fim": 92030
+      },
+      {
+        "operadora": "Bras Nuvem",
+        "inicio": 92031,
+        "fim": 92031
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 92032,
+        "fim": 92035
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 92036,
+        "fim": 92036
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 92037,
+        "fim": 92082
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 92083,
+        "fim": 92084
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 92085,
+        "fim": 92085
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 92086,
+        "fim": 92087
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92088,
+        "fim": 92093
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 92094,
+        "fim": 92118
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 92119,
+        "fim": 92119
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 92120,
+        "fim": 92135
+      },
+      {
+        "operadora": "Airnity",
+        "inicio": 92136,
+        "fim": 92136
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 92137,
+        "fim": 92166
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 92167,
+        "fim": 92168
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 92169,
+        "fim": 92199
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92201,
+        "fim": 92205
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 92206,
+        "fim": 92233
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 92234,
+        "fim": 92236
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 92237,
+        "fim": 92299
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 92301,
+        "fim": 92437
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 92438,
+        "fim": 92443
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 92444,
+        "fim": 92444
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 92447,
+        "fim": 92695
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 93000,
+        "fim": 93019
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 93020,
+        "fim": 93084
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93085,
+        "fim": 93085
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 93086,
+        "fim": 93099
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 93100,
+        "fim": 93115
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 93117,
+        "fim": 93187
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 93190,
+        "fim": 93199
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 93200,
+        "fim": 93239
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 93240,
+        "fim": 93299
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93307
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 93308,
+        "fim": 93332
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93333,
+        "fim": 93333
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 93334,
+        "fim": 93499
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93535,
+        "fim": 93536
+      },
+      {
+        "operadora": "Emnify",
+        "inicio": 93550,
+        "fim": 93584
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93585,
+        "fim": 93585
+      },
+      {
+        "operadora": "Emnify",
+        "inicio": 93586,
+        "fim": 93592
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93624
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 93700,
+        "fim": 93779
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 93800,
+        "fim": 93810
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 93811,
+        "fim": 93811
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 93815,
+        "fim": 93815
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93834,
+        "fim": 93842
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 93900,
+        "fim": 93962
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 94000,
+        "fim": 94089
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 94090,
+        "fim": 94099
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 94100,
+        "fim": 94399
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 94400,
+        "fim": 94439
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 94440,
+        "fim": 94499
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 94500,
+        "fim": 94599
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 94600,
+        "fim": 94699
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 94700,
+        "fim": 94799
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 94800,
+        "fim": 95009
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 95010,
+        "fim": 95014
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 95015,
+        "fim": 95019
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 95020,
+        "fim": 95035
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 95037,
+        "fim": 95099
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 95100,
+        "fim": 95101
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 95104,
+        "fim": 95104
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 95106,
+        "fim": 95109
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 95113,
+        "fim": 95114
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 95116,
+        "fim": 95170
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 95172,
+        "fim": 95179
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 95185,
+        "fim": 95186
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 95190,
+        "fim": 95190
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 95192,
+        "fim": 95211
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95213,
+        "fim": 95213
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 95214,
+        "fim": 95299
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 95300,
+        "fim": 95324
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 95325,
+        "fim": 95326
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 95327,
+        "fim": 95398
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 95399,
+        "fim": 95399
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 95400,
+        "fim": 95471
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 95472,
+        "fim": 95474
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 95475,
+        "fim": 95499
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 95500,
+        "fim": 95500
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 95520,
+        "fim": 95520
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 95530,
+        "fim": 95530
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 95540,
+        "fim": 95540
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 95550,
+        "fim": 95552
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 95554,
+        "fim": 95559
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 95569,
+        "fim": 95571
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 95577,
+        "fim": 95600
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 95602,
+        "fim": 95602
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 95604,
+        "fim": 95610
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 95617,
+        "fim": 95619
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 95628,
+        "fim": 95630
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 95636,
+        "fim": 95640
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 95647,
+        "fim": 95699
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 95700,
+        "fim": 95768
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 95769,
+        "fim": 95786
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 95787,
+        "fim": 95999
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96001
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 96011,
+        "fim": 96056
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 96057,
+        "fim": 96060
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 96061,
+        "fim": 96167
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 96168,
+        "fim": 96181
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 96182,
+        "fim": 96199
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 96200,
+        "fim": 96299
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 96300,
+        "fim": 96339
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 96340,
+        "fim": 96369
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 96370,
+        "fim": 96419
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 96420,
+        "fim": 96469
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 96470,
+        "fim": 96499
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 96500,
+        "fim": 96569
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 96570,
+        "fim": 96650
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 96651,
+        "fim": 96839
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 96840,
+        "fim": 96866
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 96867,
+        "fim": 96899
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 96900,
+        "fim": 96913
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 96914,
+        "fim": 96931
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 96932,
+        "fim": 96999
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97011,
+        "fim": 97051
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97052,
+        "fim": 97086
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 97087,
+        "fim": 97599
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97600,
+        "fim": 97699
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97700,
+        "fim": 97806
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97807,
+        "fim": 97899
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97950,
+        "fim": 97967
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97968,
+        "fim": 97970
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97971,
+        "fim": 97999
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 98000,
+        "fim": 98000
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98010,
+        "fim": 98799
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98800,
+        "fim": 99027
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99100,
+        "fim": 99499
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99500,
+        "fim": 99999
+      }
+    ],
+    "12": [
+      {
+        "operadora": "Arqia",
+        "inicio": 91000,
+        "fim": 91000
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91002,
+        "fim": 91002
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91007,
+        "fim": 91007
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91009,
+        "fim": 91009
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91044,
+        "fim": 91045
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91109,
+        "fim": 91109
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92006
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 92036,
+        "fim": 92036
+      },
+      {
+        "operadora": "Airnity",
+        "inicio": 92130,
+        "fim": 92130
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 92167,
+        "fim": 92168
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93085,
+        "fim": 93085
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93485,
+        "fim": 93485
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93585,
+        "fim": 93585
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93632
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 93811,
+        "fim": 93811
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 93815,
+        "fim": 93815
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93834,
+        "fim": 93842
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95369,
+        "fim": 95369
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 96666,
+        "fim": 96666
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97401,
+        "fim": 97412
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97600,
+        "fim": 97600
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97601
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97602,
+        "fim": 97606
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97607,
+        "fim": 97622
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97811,
+        "fim": 97814
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97850,
+        "fim": 97850
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97898,
+        "fim": 97898
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98301
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98303,
+        "fim": 98321
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98599,
+        "fim": 98599
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98700,
+        "fim": 98712
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98800,
+        "fim": 98899
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99100,
+        "fim": 99261
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99600,
+        "fim": 99800
+      }
+    ],
+    "13": [
+      {
+        "operadora": "Arqia",
+        "inicio": 91000,
+        "fim": 91000
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91002,
+        "fim": 91002
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91044,
+        "fim": 91045
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91109,
+        "fim": 91109
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 91297,
+        "fim": 91298
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 91880,
+        "fim": 91893
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92006
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 92036,
+        "fim": 92036
+      },
+      {
+        "operadora": "Airnity",
+        "inicio": 92137,
+        "fim": 92137
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93632
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 93811,
+        "fim": 93811
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 93815,
+        "fim": 93815
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93834,
+        "fim": 93840
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95475,
+        "fim": 95475
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 95538,
+        "fim": 95551
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97401,
+        "fim": 97427
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97600,
+        "fim": 97600
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97601
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97603,
+        "fim": 97605
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97800,
+        "fim": 97829
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98233
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98599,
+        "fim": 98599
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98801,
+        "fim": 98884
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99100,
+        "fim": 99214
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99600,
+        "fim": 99829
+      }
+    ],
+    "14": [
+      {
+        "operadora": "Claro",
+        "inicio": 91000,
+        "fim": 91007
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 91008,
+        "fim": 91008
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 91009,
+        "fim": 91029
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91032,
+        "fim": 91032
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91044,
+        "fim": 91045
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91128,
+        "fim": 91128
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 91234,
+        "fim": 91235
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92006
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 92036,
+        "fim": 92036
+      },
+      {
+        "operadora": "Airnity",
+        "inicio": 92139,
+        "fim": 92139
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93085,
+        "fim": 93085
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93632
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 93811,
+        "fim": 93811
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 93815,
+        "fim": 93815
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93834,
+        "fim": 93844
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95976,
+        "fim": 95976
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97402,
+        "fim": 97402
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97600,
+        "fim": 97600
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97601
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97602,
+        "fim": 97604
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97605,
+        "fim": 97609
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98233
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98800,
+        "fim": 98841
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99101,
+        "fim": 99149
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99151,
+        "fim": 99159
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99161,
+        "fim": 99169
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99171,
+        "fim": 99179
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99181,
+        "fim": 99189
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99191,
+        "fim": 99199
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99600,
+        "fim": 99935
+      }
+    ],
+    "15": [
+      {
+        "operadora": "Arqia",
+        "inicio": 91000,
+        "fim": 91000
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91002,
+        "fim": 91002
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91044,
+        "fim": 91045
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91128,
+        "fim": 91128
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91200,
+        "fim": 91200
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 91213,
+        "fim": 91214
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92005
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 92036,
+        "fim": 92036
+      },
+      {
+        "operadora": "Airnity",
+        "inicio": 92132,
+        "fim": 92132
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93632
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 93811,
+        "fim": 93811
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 93815,
+        "fim": 93815
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93834,
+        "fim": 93839
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95374,
+        "fim": 95374
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97407
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97600,
+        "fim": 97600
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97601
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97602,
+        "fim": 97604
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97605,
+        "fim": 97612
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98191
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98800,
+        "fim": 98846
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99100,
+        "fim": 99289
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99600,
+        "fim": 99899
+      }
+    ],
+    "16": [
+      {
+        "operadora": "Arqia",
+        "inicio": 91000,
+        "fim": 91000
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91002,
+        "fim": 91002
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91044,
+        "fim": 91045
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91128,
+        "fim": 91128
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 91213,
+        "fim": 91214
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92007
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 92036,
+        "fim": 92036
+      },
+      {
+        "operadora": "Airnity",
+        "inicio": 92135,
+        "fim": 92135
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93633
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 93811,
+        "fim": 93811
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 93815,
+        "fim": 93815
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93834,
+        "fim": 93844
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 95520,
+        "fim": 95520
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95782,
+        "fim": 95782
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96001
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97407
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97600,
+        "fim": 97600
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97601
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97602,
+        "fim": 97604
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97605,
+        "fim": 97606
+      },
+      {
+        "operadora": "Terapar",
+        "inicio": 97610,
+        "fim": 97614
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97615,
+        "fim": 97626
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 98000,
+        "fim": 98008
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98271
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98800,
+        "fim": 98877
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 98900,
+        "fim": 98939
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 98945,
+        "fim": 98999
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99000,
+        "fim": 99039
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99040,
+        "fim": 99099
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99100,
+        "fim": 99466
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99467,
+        "fim": 99599
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99600,
+        "fim": 99656
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99659,
+        "fim": 99698
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99700,
+        "fim": 99799
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99818,
+        "fim": 99960
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99961,
+        "fim": 99964
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99965,
+        "fim": 99974
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99975,
+        "fim": 99975
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99976,
+        "fim": 99990
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99991,
+        "fim": 99994
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99995,
+        "fim": 99999
+      }
+    ],
+    "17": [
+      {
+        "operadora": "Arqia",
+        "inicio": 91000,
+        "fim": 91003
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91004,
+        "fim": 91006
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91012,
+        "fim": 91012
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91044,
+        "fim": 91045
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91128,
+        "fim": 91128
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 91231,
+        "fim": 91232
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92007
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 92036,
+        "fim": 92036
+      },
+      {
+        "operadora": "Airnity",
+        "inicio": 92138,
+        "fim": 92138
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93643
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 93811,
+        "fim": 93811
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 93815,
+        "fim": 93815
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93834,
+        "fim": 93842
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95693,
+        "fim": 95693
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97600,
+        "fim": 97600
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97601
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97602,
+        "fim": 97604
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97605,
+        "fim": 97608
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98231
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98800,
+        "fim": 98847
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99100,
+        "fim": 99286
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99600,
+        "fim": 99689
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99701,
+        "fim": 99709
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99711,
+        "fim": 99719
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99721,
+        "fim": 99729
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99731,
+        "fim": 99739
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99741,
+        "fim": 99749
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99751,
+        "fim": 99759
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99761,
+        "fim": 99769
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99771,
+        "fim": 99789
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99791,
+        "fim": 99794
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99971,
+        "fim": 99979
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99993,
+        "fim": 99993
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99996,
+        "fim": 99998
+      }
+    ],
+    "18": [
+      {
+        "operadora": "Arqia",
+        "inicio": 91000,
+        "fim": 91000
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91002,
+        "fim": 91002
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91044,
+        "fim": 91045
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91128,
+        "fim": 91128
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 91213,
+        "fim": 91214
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92006
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 92036,
+        "fim": 92036
+      },
+      {
+        "operadora": "Airnity",
+        "inicio": 92131,
+        "fim": 92131
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93085,
+        "fim": 93085
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93634
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 93815,
+        "fim": 93815
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93834,
+        "fim": 93839
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95247,
+        "fim": 95247
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97600,
+        "fim": 97600
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97601
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97602,
+        "fim": 97604
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97605,
+        "fim": 97612
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98207
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98800,
+        "fim": 98829
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99100,
+        "fim": 99204
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99600,
+        "fim": 99843
+      }
+    ],
+    "19": [
+      {
+        "operadora": "Arqia",
+        "inicio": 91000,
+        "fim": 91007
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91012,
+        "fim": 91012
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91044,
+        "fim": 91045
+      },
+      {
+        "operadora": "1nce",
+        "inicio": 91109,
+        "fim": 91109
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 91213,
+        "fim": 91214
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92011
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 92036,
+        "fim": 92036
+      },
+      {
+        "operadora": "Airnity",
+        "inicio": 92133,
+        "fim": 92133
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93620
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93622,
+        "fim": 93634
+      },
+      {
+        "operadora": "Cubic Telecom",
+        "inicio": 93815,
+        "fim": 93815
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93834,
+        "fim": 93839
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93841,
+        "fim": 93842
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 95321,
+        "fim": 95334
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95871,
+        "fim": 95871
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 97100,
+        "fim": 97199
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97401,
+        "fim": 97428
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97600,
+        "fim": 97600
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97602
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97603,
+        "fim": 97605
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97611,
+        "fim": 97620
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97800,
+        "fim": 97829
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98460
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98599,
+        "fim": 98612
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98700,
+        "fim": 98777
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98779,
+        "fim": 98783
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98800,
+        "fim": 98899
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98900,
+        "fim": 99019
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99100,
+        "fim": 99599
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99600,
+        "fim": 99999
+      }
+    ],
+    "21": [
+      {
+        "operadora": "Arqia",
+        "inicio": 91000,
+        "fim": 91006
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 91018,
+        "fim": 91019
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 91036,
+        "fim": 91040
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92015
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 92016,
+        "fim": 92016
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92017,
+        "fim": 92020
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 92021,
+        "fim": 92021
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92022,
+        "fim": 92047
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 92118,
+        "fim": 92118
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 92367,
+        "fim": 92367
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93623
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93834,
+        "fim": 93838
+      },
+      {
+        "operadora": "iez! telecom",
+        "inicio": 94000,
+        "fim": 94001
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 95000,
+        "fim": 95000
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 95100,
+        "fim": 95123
+      },
+      {
+        "operadora": "Emnify",
+        "inicio": 95555,
+        "fim": 95555
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 95900,
+        "fim": 95960
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 96001,
+        "fim": 96010
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 96011,
+        "fim": 96011
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 96012,
+        "fim": 96013
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 96014,
+        "fim": 96021
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 96022,
+        "fim": 96028
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 96099,
+        "fim": 96099
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 96401,
+        "fim": 96499
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 96500,
+        "fim": 96599
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 96600,
+        "fim": 96699
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 96700,
+        "fim": 96799
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 96800,
+        "fim": 96899
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 96900,
+        "fim": 96999
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97000,
+        "fim": 97099
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 97100,
+        "fim": 97299
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97300,
+        "fim": 97899
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97900,
+        "fim": 98999
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99000,
+        "fim": 99499
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99500,
+        "fim": 99999
+      }
+    ],
+    "22": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92018
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 92548,
+        "fim": 92548
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93620
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93834,
+        "fim": 93838
+      },
+      {
+        "operadora": "iez! telecom",
+        "inicio": 94000,
+        "fim": 94000
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97406
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97600,
+        "fim": 97607
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98187
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98800,
+        "fim": 98839
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98841,
+        "fim": 98849
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98851,
+        "fim": 98854
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98857,
+        "fim": 98859
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98861,
+        "fim": 98879
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99101,
+        "fim": 99105
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99200,
+        "fim": 99219
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99221,
+        "fim": 99229
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99231,
+        "fim": 99239
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99241,
+        "fim": 99249
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99251,
+        "fim": 99259
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99261,
+        "fim": 99269
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99271,
+        "fim": 99279
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99281,
+        "fim": 99293
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99600,
+        "fim": 99653
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99700,
+        "fim": 99999
+      }
+    ],
+    "24": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92002
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92004,
+        "fim": 92006
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 92753,
+        "fim": 92753
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93620
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93834,
+        "fim": 93836
+      },
+      {
+        "operadora": "iez! telecom",
+        "inicio": 94000,
+        "fim": 94001
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97000,
+        "fim": 97000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97405
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97607
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97834,
+        "fim": 97835
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98184
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98186,
+        "fim": 98189
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98800,
+        "fim": 98889
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99200,
+        "fim": 99335
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99395,
+        "fim": 99395
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99811,
+        "fim": 99819
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99821,
+        "fim": 99829
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99831,
+        "fim": 99839
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99841,
+        "fim": 99894
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99901,
+        "fim": 99909
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99911,
+        "fim": 99999
+      }
+    ],
+    "27": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92001
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 92834,
+        "fim": 92834
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "iez! telecom",
+        "inicio": 94000,
+        "fim": 94000
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 97100,
+        "fim": 97113
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97605
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98109
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98111,
+        "fim": 98129
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98131,
+        "fim": 98139
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98141,
+        "fim": 98159
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98161,
+        "fim": 98194
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98800,
+        "fim": 98889
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98891,
+        "fim": 98903
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99201,
+        "fim": 99205
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99222,
+        "fim": 99229
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99231,
+        "fim": 99239
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99241,
+        "fim": 99249
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99251,
+        "fim": 99259
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99261,
+        "fim": 99279
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99281,
+        "fim": 99289
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99291,
+        "fim": 99294
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99296,
+        "fim": 99299
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99309,
+        "fim": 99309
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99311,
+        "fim": 99312
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99316,
+        "fim": 99328
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99500,
+        "fim": 99999
+      }
+    ],
+    "28": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92000
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 92691,
+        "fim": 92691
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97605
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98103
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98111,
+        "fim": 98122
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98801,
+        "fim": 98809
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98811,
+        "fim": 98811
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98814,
+        "fim": 98817
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99210,
+        "fim": 99210
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99222,
+        "fim": 99222
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99251,
+        "fim": 99258
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99271,
+        "fim": 99279
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99291,
+        "fim": 99291
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99298,
+        "fim": 99298
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99881,
+        "fim": 99886
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99896,
+        "fim": 99959
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99961,
+        "fim": 99969
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99971,
+        "fim": 99979
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99981,
+        "fim": 99989
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99991,
+        "fim": 99999
+      }
+    ],
+    "31": [
+      {
+        "operadora": "Arqia",
+        "inicio": 91000,
+        "fim": 91014
+      },
+      {
+        "operadora": "Airnity",
+        "inicio": 91015,
+        "fim": 91015
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92009
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 92016,
+        "fim": 92016
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93306
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93620
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93834,
+        "fim": 93836
+      },
+      {
+        "operadora": "iez! telecom",
+        "inicio": 94000,
+        "fim": 94000
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95347,
+        "fim": 95347
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 97100,
+        "fim": 97299
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97300,
+        "fim": 97345
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97348,
+        "fim": 97350
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 97351,
+        "fim": 97351
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97352,
+        "fim": 97366
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 97367,
+        "fim": 97383
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 97385,
+        "fim": 97399
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97401
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97500,
+        "fim": 97547
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97553,
+        "fim": 97599
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97615
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 97834,
+        "fim": 97834
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98000,
+        "fim": 98056
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98100,
+        "fim": 98121
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98200,
+        "fim": 98999
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99000,
+        "fim": 99042
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99060,
+        "fim": 99099
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99100,
+        "fim": 99499
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99500,
+        "fim": 99999
+      }
+    ],
+    "32": [
+      {
+        "operadora": "Arqia",
+        "inicio": 91000,
+        "fim": 91002
+      },
+      {
+        "operadora": "Airnity",
+        "inicio": 91003,
+        "fim": 91003
+      },
+      {
+        "operadora": "Ligue",
+        "inicio": 91234,
+        "fim": 91234
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92001
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93834,
+        "fim": 93836
+      },
+      {
+        "operadora": "iez! telecom",
+        "inicio": 94000,
+        "fim": 94000
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95619,
+        "fim": 95619
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97602
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98400,
+        "fim": 98525
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98700,
+        "fim": 98727
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98800,
+        "fim": 98879
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98881,
+        "fim": 98899
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99100,
+        "fim": 99151
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99153,
+        "fim": 99156
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99158,
+        "fim": 99168
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99172,
+        "fim": 99186
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99193,
+        "fim": 99199
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99800,
+        "fim": 99896
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99900,
+        "fim": 99999
+      }
+    ],
+    "33": [
+      {
+        "operadora": "Arqia",
+        "inicio": 91000,
+        "fim": 91002
+      },
+      {
+        "operadora": "Airnity",
+        "inicio": 91003,
+        "fim": 91003
+      },
+      {
+        "operadora": "Ligue",
+        "inicio": 91234,
+        "fim": 91234
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92000
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95402,
+        "fim": 95402
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97602
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98400,
+        "fim": 98468
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98700,
+        "fim": 98747
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98749,
+        "fim": 98765
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98800,
+        "fim": 98899
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99100,
+        "fim": 99159
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99161,
+        "fim": 99161
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99163,
+        "fim": 99180
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99190,
+        "fim": 99199
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99700,
+        "fim": 99754
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99800,
+        "fim": 99880
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99900,
+        "fim": 99999
+      }
+    ],
+    "34": [
+      {
+        "operadora": "Arqia",
+        "inicio": 91000,
+        "fim": 91002
+      },
+      {
+        "operadora": "Airnity",
+        "inicio": 91003,
+        "fim": 91003
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92002
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "iez! telecom",
+        "inicio": 94000,
+        "fim": 94000
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95328,
+        "fim": 95328
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 95555,
+        "fim": 95555
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96666,
+        "fim": 96666
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97605
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 97777,
+        "fim": 97777
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98400,
+        "fim": 98447
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98700,
+        "fim": 98700
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98719,
+        "fim": 98719
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98721,
+        "fim": 98721
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98800,
+        "fim": 98869
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98871,
+        "fim": 98879
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98881,
+        "fim": 98889
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98891,
+        "fim": 98899
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99100,
+        "fim": 99291
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99293,
+        "fim": 99342
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99630,
+        "fim": 99699
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99706,
+        "fim": 99758
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99762,
+        "fim": 99782
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99789,
+        "fim": 99799
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99800,
+        "fim": 99843
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99854,
+        "fim": 99856
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99859,
+        "fim": 99900
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99901,
+        "fim": 99959
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99960,
+        "fim": 99979
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99981,
+        "fim": 99989
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99990,
+        "fim": 99999
+      }
+    ],
+    "35": [
+      {
+        "operadora": "Vivo",
+        "inicio": 91000,
+        "fim": 91024
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 91025,
+        "fim": 91027
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 91028,
+        "fim": 91042
+      },
+      {
+        "operadora": "Airnity",
+        "inicio": 91043,
+        "fim": 91043
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92004
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93620
+      },
+      {
+        "operadora": "iez! telecom",
+        "inicio": 94000,
+        "fim": 94001
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95473,
+        "fim": 95473
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97603
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98400,
+        "fim": 98409
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98411,
+        "fim": 98419
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98421,
+        "fim": 98429
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98431,
+        "fim": 98439
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98441,
+        "fim": 98449
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98451,
+        "fim": 98459
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98461,
+        "fim": 98469
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98471,
+        "fim": 98479
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98700,
+        "fim": 98724
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98800,
+        "fim": 98849
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98851,
+        "fim": 98859
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98861,
+        "fim": 98869
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98871,
+        "fim": 98887
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98889,
+        "fim": 98889
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98891,
+        "fim": 98899
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99100,
+        "fim": 99239
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99241,
+        "fim": 99277
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99670,
+        "fim": 99674
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99700,
+        "fim": 99778
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99779,
+        "fim": 99779
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99780,
+        "fim": 99781
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99800,
+        "fim": 99990
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99991,
+        "fim": 99991
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99992,
+        "fim": 99997
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99998,
+        "fim": 99999
+      }
+    ],
+    "37": [
+      {
+        "operadora": "Arqia",
+        "inicio": 91000,
+        "fim": 91001
+      },
+      {
+        "operadora": "Airnity",
+        "inicio": 91002,
+        "fim": 91002
+      },
+      {
+        "operadora": "Ligue",
+        "inicio": 91234,
+        "fim": 91234
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92001
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "iez! telecom",
+        "inicio": 94000,
+        "fim": 94000
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95826,
+        "fim": 95826
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97602
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98400,
+        "fim": 98419
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98421,
+        "fim": 98426
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98800,
+        "fim": 98849
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98851,
+        "fim": 98858
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99100,
+        "fim": 99162
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99164,
+        "fim": 99166
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99168,
+        "fim": 99184
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99186,
+        "fim": 99186
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99191,
+        "fim": 99199
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99660,
+        "fim": 99666
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99669,
+        "fim": 99672
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99778,
+        "fim": 99779
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99801,
+        "fim": 99809
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99811,
+        "fim": 99881
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99901,
+        "fim": 99909
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99911,
+        "fim": 99919
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99921,
+        "fim": 99929
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99931,
+        "fim": 99939
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99941,
+        "fim": 99949
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99951,
+        "fim": 99959
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99961,
+        "fim": 99969
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99970,
+        "fim": 99979
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99980,
+        "fim": 99989
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99991,
+        "fim": 99999
+      }
+    ],
+    "38": [
+      {
+        "operadora": "Arqia",
+        "inicio": 91000,
+        "fim": 91002
+      },
+      {
+        "operadora": "Airnity",
+        "inicio": 91002,
+        "fim": 91003
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92000
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93620,
+        "fim": 93620
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95634,
+        "fim": 95634
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97602
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98401,
+        "fim": 98419
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98421,
+        "fim": 98429
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98431,
+        "fim": 98437
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98801,
+        "fim": 98809
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98811,
+        "fim": 98819
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98821,
+        "fim": 98829
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98831,
+        "fim": 98839
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98841,
+        "fim": 98849
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98851,
+        "fim": 98856
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98858,
+        "fim": 98874
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99100,
+        "fim": 99232
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99234,
+        "fim": 99271
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99722,
+        "fim": 99787
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99800,
+        "fim": 99886
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99889,
+        "fim": 99999
+      }
+    ],
+    "41": [
+      {
+        "operadora": "Arqia",
+        "inicio": 91000,
+        "fim": 91004
+      },
+      {
+        "operadora": "Airnity",
+        "inicio": 91005,
+        "fim": 91005
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92006
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 96347,
+        "fim": 96347
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97403
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97615
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98400,
+        "fim": 98519
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98521,
+        "fim": 98527
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98529,
+        "fim": 98538
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98540,
+        "fim": 98541
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98700,
+        "fim": 98904
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99100,
+        "fim": 99304
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99500,
+        "fim": 99562
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99564,
+        "fim": 99999
+      }
+    ],
+    "42": [
+      {
+        "operadora": "Airnity",
+        "inicio": 91000,
+        "fim": 91000
+      },
+      {
+        "operadora": "Ligue",
+        "inicio": 91234,
+        "fim": 91234
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92002
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 96823,
+        "fim": 96823
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97604
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98401,
+        "fim": 98409
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98411,
+        "fim": 98419
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98421,
+        "fim": 98429
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98431,
+        "fim": 98435
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98439,
+        "fim": 98445
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98800,
+        "fim": 98891
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99100,
+        "fim": 99109
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99111,
+        "fim": 99119
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99121,
+        "fim": 99129
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99131,
+        "fim": 99139
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99141,
+        "fim": 99149
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99151,
+        "fim": 99159
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99161,
+        "fim": 99166
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99800,
+        "fim": 99875
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99900,
+        "fim": 99999
+      }
+    ],
+    "43": [
+      {
+        "operadora": "Airnity",
+        "inicio": 91000,
+        "fim": 91000
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92005
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 96725,
+        "fim": 96725
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97610
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98111,
+        "fim": 98111
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98401,
+        "fim": 98409
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98411,
+        "fim": 98419
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98421,
+        "fim": 98429
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98431,
+        "fim": 98439
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98441,
+        "fim": 98449
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98451,
+        "fim": 98459
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98461,
+        "fim": 98463
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98473,
+        "fim": 98479
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98481,
+        "fim": 98489
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98491,
+        "fim": 98494
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98498,
+        "fim": 98499
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98800,
+        "fim": 98882
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99100,
+        "fim": 99212
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99600,
+        "fim": 99699
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99800,
+        "fim": 99875
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99900,
+        "fim": 99939
+      },
+      {
+        "operadora": "Sercomtel",
+        "inicio": 99941,
+        "fim": 99949
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99950,
+        "fim": 99990
+      },
+      {
+        "operadora": "Sercomtel",
+        "inicio": 99991,
+        "fim": 99998
+      }
+    ],
+    "44": [
+      {
+        "operadora": "Airnity",
+        "inicio": 91000,
+        "fim": 91000
+      },
+      {
+        "operadora": "Ligue",
+        "inicio": 91234,
+        "fim": 91234
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92005
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 96591,
+        "fim": 96591
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97609
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98401,
+        "fim": 98409
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98411,
+        "fim": 98419
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98421,
+        "fim": 98429
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98431,
+        "fim": 98439
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98441,
+        "fim": 98449
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98451,
+        "fim": 98459
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98461,
+        "fim": 98462
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98464,
+        "fim": 98464
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98800,
+        "fim": 98868
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99100,
+        "fim": 99109
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99111,
+        "fim": 99119
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99121,
+        "fim": 99129
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99131,
+        "fim": 99139
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99141,
+        "fim": 99149
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99151,
+        "fim": 99159
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99161,
+        "fim": 99169
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99171,
+        "fim": 99190
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99600,
+        "fim": 99601
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99700,
+        "fim": 99776
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99800,
+        "fim": 99999
+      }
+    ],
+    "45": [
+      {
+        "operadora": "Airnity",
+        "inicio": 91000,
+        "fim": 91000
+      },
+      {
+        "operadora": "Ligue",
+        "inicio": 91234,
+        "fim": 91234
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92004
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 96948,
+        "fim": 96948
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97607
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98401,
+        "fim": 98409
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98411,
+        "fim": 98419
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98421,
+        "fim": 98429
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98431,
+        "fim": 98436
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98800,
+        "fim": 98844
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99100,
+        "fim": 99109
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99111,
+        "fim": 99119
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99121,
+        "fim": 99129
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99131,
+        "fim": 99139
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99141,
+        "fim": 99149
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99151,
+        "fim": 99158
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99800,
+        "fim": 99862
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99900,
+        "fim": 99999
+      }
+    ],
+    "46": [
+      {
+        "operadora": "Airnity",
+        "inicio": 91000,
+        "fim": 91000
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92003
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 96948,
+        "fim": 96948
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97505,
+        "fim": 97505
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97611
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98400,
+        "fim": 98409
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98411,
+        "fim": 98415
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98419,
+        "fim": 98419
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98421,
+        "fim": 98422
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98800,
+        "fim": 98838
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99100,
+        "fim": 99141
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99900,
+        "fim": 99942
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99970,
+        "fim": 99989
+      }
+    ],
+    "47": [
+      {
+        "operadora": "Arqia",
+        "inicio": 91000,
+        "fim": 91002
+      },
+      {
+        "operadora": "Airnity",
+        "inicio": 91003,
+        "fim": 91003
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92003
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 96427,
+        "fim": 96427
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97602
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98400,
+        "fim": 98459
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98461,
+        "fim": 98469
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98471,
+        "fim": 98489
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98491,
+        "fim": 98499
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98800,
+        "fim": 98929
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99100,
+        "fim": 99317
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99600,
+        "fim": 99795
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99900,
+        "fim": 99999
+      }
+    ],
+    "48": [
+      {
+        "operadora": "Arqia",
+        "inicio": 91000,
+        "fim": 91002
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92004
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 96136,
+        "fim": 96136
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97612
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98400,
+        "fim": 98490
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98492,
+        "fim": 98506
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98508,
+        "fim": 98509
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98800,
+        "fim": 98880
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99100,
+        "fim": 99247
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99600,
+        "fim": 99699
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99800,
+        "fim": 99868
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99900,
+        "fim": 99999
+      }
+    ],
+    "49": [
+      {
+        "operadora": "Airnity",
+        "inicio": 91000,
+        "fim": 91000
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92005
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 96529,
+        "fim": 96529
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97604
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98400,
+        "fim": 98419
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98421,
+        "fim": 98429
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98431,
+        "fim": 98438
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98501,
+        "fim": 98505
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98800,
+        "fim": 98927
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99100,
+        "fim": 99236
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99800,
+        "fim": 99841
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99900,
+        "fim": 99999
+      }
+    ],
+    "51": [
+      {
+        "operadora": "Arqia",
+        "inicio": 91000,
+        "fim": 91005
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92008
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 92634,
+        "fim": 92634
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93620
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 97100,
+        "fim": 97131
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97401
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97613
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98010,
+        "fim": 98099
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98355
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98357,
+        "fim": 98359
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98400,
+        "fim": 98670
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98672,
+        "fim": 98687
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98689,
+        "fim": 98693
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98900,
+        "fim": 99019
+      },
+      {
+        "operadora": "Virtueyes",
+        "inicio": 99088,
+        "fim": 99088
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99100,
+        "fim": 99499
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99500,
+        "fim": 99999
+      }
+    ],
+    "53": [
+      {
+        "operadora": "Virtueyes",
+        "inicio": 91873,
+        "fim": 91877
+      },
+      {
+        "operadora": "Virtueyes",
+        "inicio": 91888,
+        "fim": 91889
+      },
+      {
+        "operadora": "Virtueyes",
+        "inicio": 91899,
+        "fim": 91899
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92002
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 92579,
+        "fim": 92579
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93619
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97604
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98167
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98400,
+        "fim": 98409
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98411,
+        "fim": 98419
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98421,
+        "fim": 98429
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98431,
+        "fim": 98439
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98441,
+        "fim": 98449
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98451,
+        "fim": 98459
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98461,
+        "fim": 98469
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98473,
+        "fim": 98479
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98481,
+        "fim": 98493
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99100,
+        "fim": 99218
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99241,
+        "fim": 99248
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99700,
+        "fim": 99713
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99900,
+        "fim": 99910
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99911,
+        "fim": 99913
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99919,
+        "fim": 99938
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99939,
+        "fim": 99939
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99940,
+        "fim": 99979
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99980,
+        "fim": 99983
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99985,
+        "fim": 99989
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99990,
+        "fim": 99999
+      }
+    ],
+    "54": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92003
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 92367,
+        "fim": 92367
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93619
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97606
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98159
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98161,
+        "fim": 98172
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98400,
+        "fim": 98419
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98421,
+        "fim": 98429
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98431,
+        "fim": 98439
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98441,
+        "fim": 98449
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99100,
+        "fim": 99503
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99600,
+        "fim": 99741
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99900,
+        "fim": 99999
+      }
+    ],
+    "55": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92003
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 92481,
+        "fim": 92481
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93619
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97604
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98179
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98401,
+        "fim": 98409
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98411,
+        "fim": 98419
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98421,
+        "fim": 98429
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98431,
+        "fim": 98439
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98441,
+        "fim": 98449
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98451,
+        "fim": 98459
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98461,
+        "fim": 98469
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98471,
+        "fim": 98478
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99100,
+        "fim": 99272
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99600,
+        "fim": 99762
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99900,
+        "fim": 99999
+      }
+    ],
+    "61": [
+      {
+        "operadora": "Arqia",
+        "inicio": 91000,
+        "fim": 91002
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 91018,
+        "fim": 91022
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92005
+      },
+      {
+        "operadora": "Brisanet",
+        "inicio": 92140,
+        "fim": 92140
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93620
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 94756,
+        "fim": 94756
+      },
+      {
+        "operadora": "Emnify",
+        "inicio": 95555,
+        "fim": 95555
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97403
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97604
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98385
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98400,
+        "fim": 98599
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98601,
+        "fim": 98609
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98611,
+        "fim": 98619
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98621,
+        "fim": 98629
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98631,
+        "fim": 98639
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98641,
+        "fim": 98649
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98651,
+        "fim": 98659
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98661,
+        "fim": 98669
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98671,
+        "fim": 98679
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98681,
+        "fim": 98683
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99000,
+        "fim": 99049
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99100,
+        "fim": 99466
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99500,
+        "fim": 99599
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99601,
+        "fim": 99699
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99800,
+        "fim": 99899
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99901,
+        "fim": 99909
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99911,
+        "fim": 99919
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99921,
+        "fim": 99929
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99931,
+        "fim": 99949
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99951,
+        "fim": 99999
+      }
+    ],
+    "62": [
+      {
+        "operadora": "Arqia",
+        "inicio": 91000,
+        "fim": 91002
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 91018,
+        "fim": 91023
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92004
+      },
+      {
+        "operadora": "Brisanet",
+        "inicio": 92140,
+        "fim": 92140
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93620
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 94263,
+        "fim": 94263
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97401
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97602
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98346
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98400,
+        "fim": 98611
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98618,
+        "fim": 98667
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99100,
+        "fim": 99579
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99600,
+        "fim": 99702
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99800,
+        "fim": 99999
+      }
+    ],
+    "63": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92001
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 94812,
+        "fim": 94812
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97606
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98159
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98400,
+        "fim": 98513
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98515,
+        "fim": 98524
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99100,
+        "fim": 99139
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99200,
+        "fim": 99305
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99311,
+        "fim": 99312
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99911,
+        "fim": 99989
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99991,
+        "fim": 99999
+      }
+    ],
+    "64": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92001
+      },
+      {
+        "operadora": "Brisanet",
+        "inicio": 92140,
+        "fim": 92140
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93620
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 94937,
+        "fim": 94937
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97604
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98180
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98401,
+        "fim": 98461
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98470,
+        "fim": 98470
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98479,
+        "fim": 98483
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99200,
+        "fim": 99347
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99600,
+        "fim": 99627
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99641,
+        "fim": 99648
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99652,
+        "fim": 99655
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99658,
+        "fim": 99658
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99660,
+        "fim": 99669
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99671,
+        "fim": 99671
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99675,
+        "fim": 99676
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99677,
+        "fim": 99677
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99695,
+        "fim": 99695
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99699,
+        "fim": 99699
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99900,
+        "fim": 99912
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99915,
+        "fim": 99919
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99921,
+        "fim": 99929
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99931,
+        "fim": 99939
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99941,
+        "fim": 99965
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99966,
+        "fim": 99966
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99967,
+        "fim": 99991
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99992,
+        "fim": 99992
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99994,
+        "fim": 99998
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99999,
+        "fim": 99999
+      }
+    ],
+    "65": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92001
+      },
+      {
+        "operadora": "Brisanet",
+        "inicio": 92140,
+        "fim": 92140
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97604
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98165
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98167,
+        "fim": 98175
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98401,
+        "fim": 98409
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98411,
+        "fim": 98419
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98421,
+        "fim": 98429
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98431,
+        "fim": 98439
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98441,
+        "fim": 98449
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98451,
+        "fim": 98459
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98461,
+        "fim": 98469
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98471,
+        "fim": 98479
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99200,
+        "fim": 99363
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99600,
+        "fim": 99665
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99667,
+        "fim": 99699
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99800,
+        "fim": 99850
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99900,
+        "fim": 99999
+      }
+    ],
+    "66": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92000
+      },
+      {
+        "operadora": "Brisanet",
+        "inicio": 92140,
+        "fim": 92140
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97605
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98158
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98400,
+        "fim": 98449
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98451,
+        "fim": 98453
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98457,
+        "fim": 98482
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99200,
+        "fim": 99278
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99281,
+        "fim": 99283
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99292,
+        "fim": 99292
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99600,
+        "fim": 99665
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99667,
+        "fim": 99741
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99900,
+        "fim": 99999
+      }
+    ],
+    "67": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92002
+      },
+      {
+        "operadora": "Brisanet",
+        "inicio": 92140,
+        "fim": 92140
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 94942,
+        "fim": 94942
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97607
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98224
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98401,
+        "fim": 98409
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98411,
+        "fim": 98419
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98421,
+        "fim": 98429
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98431,
+        "fim": 98439
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98441,
+        "fim": 98449
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98451,
+        "fim": 98459
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98461,
+        "fim": 98469
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98471,
+        "fim": 98479
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98481,
+        "fim": 98484
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98488,
+        "fim": 98488
+      },
+      {
+        "operadora": "Options",
+        "inicio": 98801,
+        "fim": 98801
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99100,
+        "fim": 99353
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99600,
+        "fim": 99665
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99666,
+        "fim": 99666
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99667,
+        "fim": 99739
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99800,
+        "fim": 99897
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99898,
+        "fim": 99899
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99900,
+        "fim": 99965
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99966,
+        "fim": 99966
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99967,
+        "fim": 99991
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 99992,
+        "fim": 99993
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99994,
+        "fim": 99999
+      }
+    ],
+    "68": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92001
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97604
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98115
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98117,
+        "fim": 98124
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98401,
+        "fim": 98409
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98411,
+        "fim": 98419
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98421,
+        "fim": 98428
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99201,
+        "fim": 99262
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99281,
+        "fim": 99283
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99292,
+        "fim": 99292
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99600,
+        "fim": 99620
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99900,
+        "fim": 99999
+      }
+    ],
+    "69": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92001
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97604
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98172
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98400,
+        "fim": 98419
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98421,
+        "fim": 98429
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98431,
+        "fim": 98439
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98441,
+        "fim": 98449
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98451,
+        "fim": 98459
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98461,
+        "fim": 98469
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98471,
+        "fim": 98479
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98481,
+        "fim": 98489
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98491,
+        "fim": 98504
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99200,
+        "fim": 99399
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99600,
+        "fim": 99621
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99900,
+        "fim": 99999
+      }
+    ],
+    "71": [
+      {
+        "operadora": "Arqia",
+        "inicio": 91000,
+        "fim": 91002
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92005
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 92016,
+        "fim": 92016
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 92036,
+        "fim": 92036
+      },
+      {
+        "operadora": "Brisanet",
+        "inicio": 92140,
+        "fim": 92140
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 92748,
+        "fim": 92748
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93619
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93834,
+        "fim": 93838
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97604
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98100,
+        "fim": 98491
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98500,
+        "fim": 98561
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98600,
+        "fim": 98953
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99100,
+        "fim": 99392
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99395,
+        "fim": 99397
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99399,
+        "fim": 99418
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99600,
+        "fim": 99783
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99900,
+        "fim": 99999
+      }
+    ],
+    "73": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92001
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 92036,
+        "fim": 92036
+      },
+      {
+        "operadora": "Brisanet",
+        "inicio": 92140,
+        "fim": 92140
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 92457,
+        "fim": 92457
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93834,
+        "fim": 93838
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93840,
+        "fim": 93840
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97605
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98100,
+        "fim": 98258
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98800,
+        "fim": 98906
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99100,
+        "fim": 99174
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99176,
+        "fim": 99187
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99191,
+        "fim": 99199
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99800,
+        "fim": 99880
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99900,
+        "fim": 99999
+      }
+    ],
+    "74": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92000
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 92036,
+        "fim": 92036
+      },
+      {
+        "operadora": "Brisanet",
+        "inicio": 92140,
+        "fim": 92140
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 92384,
+        "fim": 92384
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93834,
+        "fim": 93838
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93840,
+        "fim": 93841
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97605
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98100,
+        "fim": 98157
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98801,
+        "fim": 98819
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98821,
+        "fim": 98829
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98831,
+        "fim": 98839
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98841,
+        "fim": 98849
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98851,
+        "fim": 98859
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98861,
+        "fim": 98875
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99100,
+        "fim": 99145
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99147,
+        "fim": 99149
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99151,
+        "fim": 99161
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99188,
+        "fim": 99199
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99800,
+        "fim": 99827
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99900,
+        "fim": 99989
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99991,
+        "fim": 99991
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99994,
+        "fim": 99999
+      }
+    ],
+    "75": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92001
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 92036,
+        "fim": 92036
+      },
+      {
+        "operadora": "Brisanet",
+        "inicio": 92140,
+        "fim": 92140
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 92893,
+        "fim": 92893
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93834,
+        "fim": 93841
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97605
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98100,
+        "fim": 98374
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98700,
+        "fim": 98712
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98800,
+        "fim": 98894
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98896,
+        "fim": 98899
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99100,
+        "fim": 99266
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99268,
+        "fim": 99302
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99700,
+        "fim": 99743
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99800,
+        "fim": 99897
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99900,
+        "fim": 99999
+      }
+    ],
+    "77": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92009
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 92036,
+        "fim": 92036
+      },
+      {
+        "operadora": "Brisanet",
+        "inicio": 92140,
+        "fim": 92140
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 92169,
+        "fim": 92169
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93301
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93505,
+        "fim": 93505
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93834,
+        "fim": 93838
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97603
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98100,
+        "fim": 98169
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98800,
+        "fim": 98890
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99100,
+        "fim": 99184
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99186,
+        "fim": 99214
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99700,
+        "fim": 99702
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99800,
+        "fim": 99999
+      }
+    ],
+    "79": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92001
+      },
+      {
+        "operadora": "Brisanet",
+        "inicio": 92140,
+        "fim": 92140
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 92675,
+        "fim": 92675
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97605
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98100,
+        "fim": 98180
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98800,
+        "fim": 98839
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98841,
+        "fim": 98849
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98851,
+        "fim": 98859
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98861,
+        "fim": 98869
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98871,
+        "fim": 98893
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99100,
+        "fim": 99149
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99151,
+        "fim": 99165
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99169,
+        "fim": 99182
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99191,
+        "fim": 99193
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99195,
+        "fim": 99195
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99198,
+        "fim": 99199
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99600,
+        "fim": 99665
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99667,
+        "fim": 99722
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99800,
+        "fim": 99999
+      }
+    ],
+    "81": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92005
+      },
+      {
+        "operadora": "Brisanet",
+        "inicio": 92140,
+        "fim": 92144
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93834,
+        "fim": 93836
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95168,
+        "fim": 95168
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 97100,
+        "fim": 97144
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97300,
+        "fim": 97347
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97401
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 97500,
+        "fim": 97507
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97632
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 97900,
+        "fim": 97916
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98100,
+        "fim": 98899
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98900,
+        "fim": 98999
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99100,
+        "fim": 99499
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99500,
+        "fim": 99551
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99555,
+        "fim": 99999
+      }
+    ],
+    "82": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92003
+      },
+      {
+        "operadora": "Brisanet",
+        "inicio": 92140,
+        "fim": 92140
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95634,
+        "fim": 95634
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97605
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98100,
+        "fim": 98248
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98701,
+        "fim": 98746
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98748,
+        "fim": 98794
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98800,
+        "fim": 98899
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99100,
+        "fim": 99199
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99300,
+        "fim": 99436
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99444,
+        "fim": 99444
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99600,
+        "fim": 99699
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99800,
+        "fim": 99818
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99820,
+        "fim": 99844
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99900,
+        "fim": 99999
+      }
+    ],
+    "83": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92002
+      },
+      {
+        "operadora": "Brisanet",
+        "inicio": 92140,
+        "fim": 92160
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95278,
+        "fim": 95278
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97607
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98100,
+        "fim": 98264
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98600,
+        "fim": 98647
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98649,
+        "fim": 98919
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99100,
+        "fim": 99199
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99300,
+        "fim": 99421
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99444,
+        "fim": 99444
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99600,
+        "fim": 99699
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99800,
+        "fim": 99841
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99843,
+        "fim": 99896
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99900,
+        "fim": 99999
+      }
+    ],
+    "84": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92003
+      },
+      {
+        "operadora": "Brisanet",
+        "inicio": 92140,
+        "fim": 92199
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95926,
+        "fim": 95926
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97605
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98100,
+        "fim": 98201
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98600,
+        "fim": 98698
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98700,
+        "fim": 98899
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99100,
+        "fim": 99235
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99400,
+        "fim": 99499
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99600,
+        "fim": 99710
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99800,
+        "fim": 99822
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99827,
+        "fim": 99999
+      }
+    ],
+    "85": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92006
+      },
+      {
+        "operadora": "Brisanet",
+        "inicio": 92140,
+        "fim": 92199
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95854,
+        "fim": 95854
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97401
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97609
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98100,
+        "fim": 98279
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98400,
+        "fim": 98485
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98500,
+        "fim": 98999
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99100,
+        "fim": 99299
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99400,
+        "fim": 99440
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99444,
+        "fim": 99453
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99600,
+        "fim": 99872
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99900,
+        "fim": 99999
+      }
+    ],
+    "86": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92001
+      },
+      {
+        "operadora": "Brisanet",
+        "inicio": 92140,
+        "fim": 92144
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95428,
+        "fim": 95428
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97605
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98100,
+        "fim": 98205
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98621,
+        "fim": 98621
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98800,
+        "fim": 98869
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98871,
+        "fim": 98879
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98881,
+        "fim": 98889
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98891,
+        "fim": 98907
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99400,
+        "fim": 99598
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99800,
+        "fim": 99835
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99838,
+        "fim": 99867
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99900,
+        "fim": 99999
+      }
+    ],
+    "87": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92001
+      },
+      {
+        "operadora": "Brisanet",
+        "inicio": 92140,
+        "fim": 92145
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95746,
+        "fim": 95746
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97604
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98100,
+        "fim": 98242
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98801,
+        "fim": 98881
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99100,
+        "fim": 99212
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99243,
+        "fim": 99243
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99253,
+        "fim": 99253
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99600,
+        "fim": 99670
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99675,
+        "fim": 99683
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99709,
+        "fim": 99709
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99800,
+        "fim": 99827
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99900,
+        "fim": 99999
+      }
+    ],
+    "88": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92001
+      },
+      {
+        "operadora": "Brisanet",
+        "inicio": 92140,
+        "fim": 92199
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95157,
+        "fim": 95157
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97608
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98100,
+        "fim": 98239
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98800,
+        "fim": 98889
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98891,
+        "fim": 98896
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99200,
+        "fim": 99384
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99400,
+        "fim": 99499
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99600,
+        "fim": 99755
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99761,
+        "fim": 99874
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99900,
+        "fim": 99999
+      }
+    ],
+    "89": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92000
+      },
+      {
+        "operadora": "Brisanet",
+        "inicio": 92140,
+        "fim": 92140
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 95901,
+        "fim": 95901
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97603
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98100,
+        "fim": 98182
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98801,
+        "fim": 98809
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98811,
+        "fim": 98819
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98821,
+        "fim": 98835
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99400,
+        "fim": 99475
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99900,
+        "fim": 99942
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99944,
+        "fim": 99947
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99971,
+        "fim": 99979
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99981,
+        "fim": 99994
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99997,
+        "fim": 99997
+      }
+    ],
+    "91": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92005
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97610
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98010,
+        "fim": 98399
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98400,
+        "fim": 98651
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98700,
+        "fim": 98709
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98711,
+        "fim": 98719
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98721,
+        "fim": 98729
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98731,
+        "fim": 98739
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98741,
+        "fim": 98749
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98751,
+        "fim": 98754
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98756,
+        "fim": 98759
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98761,
+        "fim": 98769
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98771,
+        "fim": 98771
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98800,
+        "fim": 98899
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98900,
+        "fim": 98996
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99100,
+        "fim": 99424
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99601,
+        "fim": 99609
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99611,
+        "fim": 99619
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99621,
+        "fim": 99629
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99631,
+        "fim": 99639
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99641,
+        "fim": 99642
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99800,
+        "fim": 99824
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99826,
+        "fim": 99840
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99901,
+        "fim": 99908
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99912,
+        "fim": 99919
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99921,
+        "fim": 99926
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99933,
+        "fim": 99933
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99940,
+        "fim": 99944
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99949,
+        "fim": 99949
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99951,
+        "fim": 99951
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99960,
+        "fim": 99969
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99971,
+        "fim": 99971
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99975,
+        "fim": 99975
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99977,
+        "fim": 99989
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99991,
+        "fim": 99999
+      }
+    ],
+    "92": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92001
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 92016,
+        "fim": 92016
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 94687,
+        "fim": 94687
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97602
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98293
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98400,
+        "fim": 98647
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98801,
+        "fim": 98809
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98811,
+        "fim": 98819
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98821,
+        "fim": 98829
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98831,
+        "fim": 98839
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98841,
+        "fim": 98849
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98851,
+        "fim": 98859
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98861,
+        "fim": 98861
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99100,
+        "fim": 99595
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99601,
+        "fim": 99609
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99612,
+        "fim": 99619
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99621,
+        "fim": 99627
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99631,
+        "fim": 99631
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99901,
+        "fim": 99909
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99911,
+        "fim": 99913
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99933,
+        "fim": 99933
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99944,
+        "fim": 99944
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99951,
+        "fim": 99951
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99961,
+        "fim": 99969
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99971,
+        "fim": 99978
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99980,
+        "fim": 99989
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99991,
+        "fim": 99991
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 99994,
+        "fim": 99999
+      }
+    ],
+    "93": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92000
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97603
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98131
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98133,
+        "fim": 98134
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98400,
+        "fim": 98439
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98801,
+        "fim": 98809
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98811,
+        "fim": 98817
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99100,
+        "fim": 99258
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99651,
+        "fim": 99659
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99901,
+        "fim": 99904
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99908,
+        "fim": 99908
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99933,
+        "fim": 99933
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99951,
+        "fim": 99952
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99954,
+        "fim": 99954
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99970,
+        "fim": 99970
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99973,
+        "fim": 99979
+      }
+    ],
+    "94": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92000
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97605
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98199
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98400,
+        "fim": 98451
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98801,
+        "fim": 98809
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98811,
+        "fim": 98817
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99100,
+        "fim": 99335
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99661,
+        "fim": 99668
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99901,
+        "fim": 99901
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99903,
+        "fim": 99904
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99908,
+        "fim": 99909
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99933,
+        "fim": 99934
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99944,
+        "fim": 99944
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99953,
+        "fim": 99953
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99955,
+        "fim": 99955
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99969,
+        "fim": 99970
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99972,
+        "fim": 99975
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99977,
+        "fim": 99977
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99979,
+        "fim": 99981
+      }
+    ],
+    "95": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92001
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97605
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98127
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98129,
+        "fim": 98129
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98400,
+        "fim": 98430
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98437,
+        "fim": 98440
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98801,
+        "fim": 98805
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99110,
+        "fim": 99179
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99901,
+        "fim": 99905
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99933,
+        "fim": 99933
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99959,
+        "fim": 99959
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99961,
+        "fim": 99965
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99967,
+        "fim": 99967
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99970,
+        "fim": 99972
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99974,
+        "fim": 99974
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99976,
+        "fim": 99977
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99981,
+        "fim": 99981
+      }
+    ],
+    "96": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92001
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97606
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98146
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98148,
+        "fim": 98148
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98400,
+        "fim": 98437
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98801,
+        "fim": 98809
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98811,
+        "fim": 98814
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99100,
+        "fim": 99220
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99901,
+        "fim": 99909
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99911,
+        "fim": 99918
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99933,
+        "fim": 99933
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99961,
+        "fim": 99968
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99970,
+        "fim": 99976
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99981,
+        "fim": 99981
+      }
+    ],
+    "97": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92000
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 94539,
+        "fim": 94539
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97602
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98128
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98400,
+        "fim": 98463
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98801,
+        "fim": 98808
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99135,
+        "fim": 99199
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99611,
+        "fim": 99613
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99901,
+        "fim": 99903
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99933,
+        "fim": 99933
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99953,
+        "fim": 99953
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99957,
+        "fim": 99959
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99978,
+        "fim": 99979
+      }
+    ],
+    "98": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92004
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 92036,
+        "fim": 92036
+      },
+      {
+        "operadora": "Brisanet",
+        "inicio": 92140,
+        "fim": 92140
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93834,
+        "fim": 93839
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 94692,
+        "fim": 94692
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97000,
+        "fim": 97029
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97603
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98356
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98400,
+        "fim": 98599
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98600,
+        "fim": 98613
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98624,
+        "fim": 98629
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98700,
+        "fim": 98758
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98766,
+        "fim": 98789
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98791,
+        "fim": 98791
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 98800,
+        "fim": 98934
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99100,
+        "fim": 99268
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99601,
+        "fim": 99609
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99611,
+        "fim": 99619
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99621,
+        "fim": 99621
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99901,
+        "fim": 99909
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99911,
+        "fim": 99913
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99933,
+        "fim": 99934
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99944,
+        "fim": 99944
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99961,
+        "fim": 99976
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99981,
+        "fim": 99985
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99988,
+        "fim": 99988
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99991,
+        "fim": 99995
+      }
+    ],
+    "99": [
+      {
+        "operadora": "Surf",
+        "inicio": 92000,
+        "fim": 92001
+      },
+      {
+        "operadora": "Brisanet",
+        "inicio": 92140,
+        "fim": 92140
+      },
+      {
+        "operadora": "Surf",
+        "inicio": 93300,
+        "fim": 93300
+      },
+      {
+        "operadora": "America Net",
+        "inicio": 93500,
+        "fim": 93500
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 93618,
+        "fim": 93618
+      },
+      {
+        "operadora": "NLT",
+        "inicio": 93834,
+        "fim": 93837
+      },
+      {
+        "operadora": "Telecall",
+        "inicio": 94581,
+        "fim": 94581
+      },
+      {
+        "operadora": "Algar",
+        "inicio": 96000,
+        "fim": 96000
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 97400,
+        "fim": 97400
+      },
+      {
+        "operadora": "Arqia",
+        "inicio": 97601,
+        "fim": 97603
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98100,
+        "fim": 98228
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98234,
+        "fim": 98279
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98285,
+        "fim": 98285
+      },
+      {
+        "operadora": "Claro",
+        "inicio": 98400,
+        "fim": 98559
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98800,
+        "fim": 98839
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98841,
+        "fim": 98849
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 98851,
+        "fim": 98861
+      },
+      {
+        "operadora": "Vivo",
+        "inicio": 99100,
+        "fim": 99251
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99631,
+        "fim": 99631
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99641,
+        "fim": 99647
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99649,
+        "fim": 99649
+      },
+      {
+        "operadora": "TIM",
+        "inicio": 99651,
+        "fim": 99651
+      }
+    ]
+  }
+}

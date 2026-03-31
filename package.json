@@ -1,0 +1,13 @@
+{
+  "name": "phone-number-classifier",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "app.mjs",
+  "scripts": {
+    "start": "node app.mjs",
+    "dev": "node app.mjs"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
